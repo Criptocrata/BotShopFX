@@ -317,6 +317,88 @@ img, svg { max-width: 100%; }
 .licencia h2 { margin: 0; font-family: var(--display); font-weight: 900; font-size: 48px; line-height: .95; text-transform: uppercase; }
 .licencia ul { margin: 16px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; color: #1B2A3D; }
 
+/* Las carteras (05-12-2026): arriba de la portada, una página por cartera, pestañas en el tablero y su puesto en la
+   ficha. Del lienzo aprobado por el dueño («BotShopFX por carteras»), con las clases de siempre. */
+.carteras-heroe { padding-top: 48px; padding-bottom: 28px; }
+.titular-carteras { font-size: clamp(44px, 6vw, 80px); max-width: 980px; }
+.carteras-heroe .entradilla { max-width: 720px; }
+.carteras { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap: 20px; padding-bottom: 40px; }
+.cartera-tarjeta { background: var(--blanco); border: 1px solid var(--borde); border-radius: 18px; padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 14px; }
+.cartera-cabeza { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 12px; }
+.cartera-cabeza h2 { margin: 0; font-family: var(--display); font-weight: 900; font-size: 38px; line-height: 1; text-transform: uppercase; }
+.cartera-cabeza h2 a { color: var(--tinta); text-decoration: none; }
+.cartera-cabeza h2 a:hover { color: var(--cobalto); }
+.puestos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; flex: 1 1 auto; }
+.puesto { display: flex; align-items: center; gap: 10px; padding: 9px 0; border-top: 1px solid var(--raya); }
+.puesto-nombre { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; }
+.puesto-nombre > a, .puesto-nombre .fuerte, .puesto-nombre .libre { font-weight: 800; color: var(--tinta); text-decoration: none; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.puesto-nombre > a:hover { color: var(--cobalto); }
+.puesto-nombre .quien { font-size: 12.5px; font-weight: 600; color: var(--suave); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.puesto-nombre .quien a { color: inherit; }
+.puesto-nombre .libre { color: var(--rojo); }
+.chispa-mini { flex: 0 0 auto; display: block; width: 112px; height: 28px; }
+.puesto-precio { flex: 0 0 68px; display: flex; flex-direction: column; align-items: flex-end; font-variant-numeric: tabular-nums; }
+.puesto-precio strong { font-weight: 800; font-size: 15px; }
+.puesto-precio span { font-size: 12px; font-weight: 800; white-space: nowrap; }
+.puesto-libre, .puesto-pendiente { color: var(--suave); }
+.pendiente { flex: 0 1 auto; font-size: 12px; font-weight: 700; color: var(--suave); text-align: right; }
+.cartera-pie { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; border-top: 1px solid var(--borde); padding-top: 14px; }
+.precio-paquete { margin: 2px 0 0; font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; color: var(--suave); }
+.suelta { margin: 2px 0 0; font-size: 13px; color: var(--suave); }
+.reglas { padding-top: 32px; padding-bottom: 64px; }
+.reglas .pasos li { flex-basis: 240px; }
+/* Las pestañas del tablero: en cartera, reserva, retirados y todos (las mueve cliente.js; sin él no salen). */
+.pestanas { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 26px; }
+/* Sin JavaScript no salen: «display: flex» taparía el «hidden» de la página. */
+.pestanas[hidden] { display: none; }
+.pestanas button { font: inherit; font-size: 15px; font-weight: 800; padding: 11px 18px; border-radius: 10px; border: 1.5px solid #C5CEDA; background: var(--blanco); color: var(--tinta); cursor: pointer; }
+.pestanas button[aria-pressed="true"] { border-color: var(--cobalto); background: var(--cobalto); color: var(--blanco); }
+.pestanas button:disabled { color: #8794A3; border-color: var(--raya); background: var(--nube); cursor: default; }
+.pestanas .cuenta { font-weight: 600; }
+.donde { display: inline-block; margin-top: 4px; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 6px; white-space: nowrap; }
+.en-cartera { color: var(--cobalto-oscuro); background: var(--cobalto-claro); text-decoration: none; }
+.en-cartera:hover { text-decoration: underline; }
+.en-reserva { color: var(--gris); background: var(--gris-claro); }
+.e-cartera { color: var(--cobalto-oscuro); background: var(--cobalto-claro); text-decoration: none; }
+.e-cartera:hover { color: var(--cobalto-oscuro); text-decoration: underline; }
+.e-reserva { color: var(--gris); background: var(--gris-claro); }
+/* En la ficha: con quién entra a menudo los mismos días (sus parientes fuertes). */
+.parecido { margin: 18px 0 0; max-width: 640px; background: #FFF7EC; border: 1px solid #F1D3A6; border-radius: 14px; padding: 14px 18px; color: #5B3B06; font-size: 15px; }
+.parecido p { margin: 0; }
+.parecido p + p { margin-top: 10px; }
+.parecido a { color: #7A4A00; font-weight: 700; }
+/* La página de cada cartera. */
+.cartera .ficha-texto h1 { margin-top: 0; }
+.cartera-cuerpo { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start; }
+.puestos-grandes { flex: 999 1 560px; min-width: 0; list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 12px; }
+.puesto-grande { background: var(--blanco); border: 1px solid var(--borde); border-radius: 16px; padding: 16px 18px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.puesto-grande .puesto-nombre { flex: 1 1 240px; }
+.puesto-grande .puesto-nombre > a, .puesto-grande .puesto-nombre .fuerte, .puesto-grande .puesto-nombre .libre { font-size: 19px; white-space: normal; }
+.puesto-grande .puesto-nombre .quien { font-size: 13.5px; white-space: normal; }
+.puesto-grande .puesto-nombre p { margin: 6px 0 0; font-size: 14.5px; color: var(--texto); }
+.puesto-grande .puesto-precio { flex: 0 0 150px; margin-left: auto; }
+.puesto-grande .puesto-precio strong { font-size: 20px; }
+.puesto-grande .puesto-precio span { font-size: 13px; }
+.puesto-num { flex: 0 0 56px; display: flex; flex-direction: column; }
+.puesto-num .mini { font-size: 11px; }
+.cifra-puesto { font-family: var(--display); font-weight: 900; font-size: 34px; line-height: 1; }
+.cartera-cuerpo > .columna { gap: 16px; }
+.caja-cartera { flex: none; min-width: 0; }
+.caja-cartera .precio-paquete { font-size: 40px; color: var(--tinta); }
+.caja-cartera .suelta { margin-top: 10px; font-size: 15px; color: var(--texto); }
+.caja-cartera .cerrada { margin-top: 18px; }
+.media-cartera h2 { font-size: 18px; }
+.media-cifra { margin: 6px 0 0; font-family: var(--display); font-weight: 900; font-size: 44px; line-height: 1; font-variant-numeric: tabular-nums; }
+.media-cartera p { margin: 6px 0 0; color: var(--texto); }
+.media-cartera .letra-pequena { font-size: 13px; color: var(--suave); }
+.aviso-cartera { background: #FFF7EC; border: 1px solid #F1D3A6; border-radius: 16px; padding: 16px 18px; font-size: 14.5px; color: #5B3B06; }
+.aviso-cartera p { margin: 0; }
+.cambios { margin: 12px 0 0; padding: 0 0 0 20px; display: flex; flex-direction: column; gap: 6px; color: var(--texto); }
+@media (max-width: 640px) {
+  .chispa-mini { width: 84px; }
+  .cartera-tarjeta { padding-left: 16px; padding-right: 16px; }
+}
+
 /* El pedido */
 .pedido { padding-top: 24px; padding-bottom: 96px; }
 .pedido-caja { max-width: 640px; background: var(--blanco); border-radius: 22px; padding: 34px 36px; box-shadow: var(--sombra); }

@@ -3,8 +3,9 @@
  *   · la compra: el correo va al cobro, que crea la factura en Plisio, y se salta a ella;
  *   · el estado del pedido en /order/?p=…, con la descarga cuando está pagado.
  * Y el tablero (14-11-2026): lo filtra por estado, activo, velas, horario y quién lo halló, busca, ordena y abre el
- * desplegable de cada robot, con su backtest y su cuarentena. Sin nada de esto la página se lee igual: los precios en
- * dólares ya están escritos, y el nombre de cada robot lleva a su ficha.
+ * desplegable de cada robot, con su backtest y su cuarentena. Con carteras (05-12-2026), además, sus pestañas (en
+ * cartera, reserva, retirados, todos), que empiezan en «en cartera». Sin nada de esto la página se lee igual: los
+ * precios en dólares ya están escritos, el tablero sale entero y el nombre de cada robot lleva a su ficha.
  * En la lengua de la página (<html lang>, 05-11-2026): inglés o español, con sus números. */
 (function () {
   "use strict";
@@ -53,7 +54,16 @@
     var cuantos = document.querySelector("[data-cuantos]");
     var quitar = document.querySelector("button[data-quitar]");
     var ninguna = cuerpoTabla.querySelector("tr.sin-resultados");
-    var elegido = {};
+    // Lo elegido al empezar: lo que la página trae pulsado (la pestaña «en cartera»), y a eso vuelve «Quitar filtros».
+    var inicial = {};
+    botones.forEach(function (b) {
+      var v = b.getAttribute("data-filtro");
+      if (b.getAttribute("aria-pressed") === "true" && v !== "todos") inicial[b.getAttribute("data-grupo")] = v;
+    });
+    var copia = function (o) { var x = {}; for (var k in o) x[k] = o[k]; return x; };
+    var elegido = copia(inicial);
+    var pestanas = document.querySelector("[data-pestanas]");
+    if (pestanas) pestanas.hidden = false;
     var normal = function (t) { return String(t || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim(); };
     var enlaceDe = function (fila) { return fila.querySelector("a[data-despliega]"); };
     var desplegableDe = function (fila) { var a = enlaceDe(fila); return a ? document.getElementById(a.getAttribute("data-despliega")) : null; };
@@ -85,7 +95,8 @@
       });
       if (ninguna) ninguna.hidden = n > 0;
       if (cuantos) cuantos.textContent = n === filas.length ? n + " robot" + (n === 1 ? "" : "s") : di(n + " of " + filas.length + " robots", n + " de " + filas.length + " robots");
-      if (quitar) quitar.hidden = !(Object.keys(elegido).some(function (g) { return elegido[g]; }) || normal(buscar && buscar.value));
+      var cambiado = function (g) { return (elegido[g] || "") !== (inicial[g] || ""); };
+      if (quitar) quitar.hidden = !(Object.keys(elegido).concat(Object.keys(inicial)).some(cambiado) || normal(buscar && buscar.value));
     };
     botones.forEach(function (b) {
       b.addEventListener("click", function () {
@@ -95,7 +106,7 @@
       });
     });
     if (buscar) buscar.addEventListener("input", pintar);
-    if (quitar) quitar.addEventListener("click", function () { elegido = {}; if (buscar) buscar.value = ""; pintar(); });
+    if (quitar) quitar.addEventListener("click", function () { elegido = copia(inicial); if (buscar) buscar.value = ""; pintar(); });
     if (orden) {
       orden.addEventListener("change", function () {
         var k = orden.value;
