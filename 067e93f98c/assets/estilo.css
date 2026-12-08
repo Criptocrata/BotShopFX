@@ -362,6 +362,9 @@ img, svg { max-width: 100%; }
 .e-cartera { color: var(--cobalto-oscuro); background: var(--cobalto-claro); text-decoration: none; }
 .e-cartera:hover { color: var(--cobalto-oscuro); text-decoration: underline; }
 .e-reserva { color: var(--gris); background: var(--gris-claro); }
+/* Aparte por hacer la misma apuesta que otros (08-12-2026): ni cartera ni reserva, en el ámbar de «.parecido». */
+.en-misma { color: #5B3B06; background: #FFF7EC; }
+.e-misma { color: #5B3B06; background: #FFF7EC; }
 /* En la ficha: con quién entra a menudo los mismos días (sus parientes fuertes). */
 .parecido { margin: 18px 0 0; max-width: 640px; background: #FFF7EC; border: 1px solid #F1D3A6; border-radius: 14px; padding: 14px 18px; color: #5B3B06; font-size: 15px; }
 .parecido p { margin: 0; }

@@ -18,8 +18,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
-<link rel="stylesheet" href="/067e93f98c/assets/estilo.css?v=8721831a90">
-<script src="/067e93f98c/assets/cliente.js?v=8721831a90" defer></script>
+<link rel="stylesheet" href="/067e93f98c/assets/estilo.css?v=64e2b929ca">
+<script src="/067e93f98c/assets/cliente.js?v=64e2b929ca" defer></script>
 </head>
 <body data-cobro="https://cobro.botshopfx.com" data-venta="cerrada">
 <div class="aviso">Preview · BotShopFX is not open yet. These are the real robots in our factory&#39;s quarantine; nothing is for sale.</div>
@@ -140,7 +140,7 @@
 <section id="rules" class="envoltura reglas">
   <h2 class="rotulo">How a portfolio is put together</h2>
   <ol class="pasos">
-    <li><span class="cifra-paso">1</span><h3>No twins</h3><p>Two robots that usually enter on the same days, in the same direction, count as one. They never go in the same portfolio.</p></li>
+    <li><span class="cifra-paso">1</span><h3>No twins</h3><p>Two robots that usually enter on the same days, in the same direction, count as one. So do two that win and lose in the same months, even if they enter on different days. They never go in the same portfolio.</p></li>
     <li><span class="cifra-paso">2</span><h3>At most two per market</h3><p>And markets that are almost the same count as one: CAC 40 and Euro Stoxx 50; EFA, VEA and EZU; IYR and VNQ; S&amp;P 500, Dow Jones and Nasdaq 100; GDX and GDXJ.</p></li>
     <li><span class="cifra-paso">3</span><h3>At least four markets</h3><p>So that a bad week in one market does not take the whole portfolio with it.</p></li>
     <li><span class="cifra-paso">4</span><h3>The one that retires, leaves</h3><p>Its seat goes to one of the best robots in the reserve that keep the three rules above.</p></li>
@@ -201,7 +201,7 @@
         <p class="pista">Click a robot's name to see its backtest and its quarantine, with their charts.</p>
       </div>
     </div>
-    <div class="pestanas" role="group" aria-label="Which robots" data-pestanas hidden><button type="button" data-grupo="donde" data-filtro="cartera" aria-pressed="true">In a portfolio · <span class="cuenta">36</span></button><button type="button" data-grupo="donde" data-filtro="reserva" aria-pressed="false">Reserve · <span class="cuenta">120</span></button><button type="button" data-grupo="donde" data-filtro="retirado" aria-pressed="false">Retired · <span class="cuenta">7</span></button><button type="button" data-grupo="donde" data-filtro="todos" aria-pressed="false">All · <span class="cuenta">163</span></button></div>
+    <div class="pestanas" role="group" aria-label="Which robots" data-pestanas hidden><button type="button" data-grupo="donde" data-filtro="cartera" aria-pressed="true">In a portfolio · <span class="cuenta">36</span></button><button type="button" data-grupo="donde" data-filtro="reserva" aria-pressed="false">Reserve · <span class="cuenta">96</span></button><button type="button" data-grupo="donde" data-filtro="misma" aria-pressed="false">Same bet · <span class="cuenta">24</span></button><button type="button" data-grupo="donde" data-filtro="retirado" aria-pressed="false">Retired · <span class="cuenta">7</span></button><button type="button" data-grupo="donde" data-filtro="todos" aria-pressed="false">All · <span class="cuenta">163</span></button></div>
     <div class="buscador">
       <label class="campo-buscar">Search<input type="search" data-buscar placeholder="Name, strategy or market" autocomplete="off"></label>
       <label class="campo-orden">Sort by<select data-orden>
@@ -399,8 +399,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/bollinger-dip-buy-dow-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="3" data-precio="110" data-record="0.10000000000000009" data-dias="68" data-juez="" data-pf="2.254177167497927" data-anual="0.1409" data-nombre="quincke" data-buscar="quincke macd + cci · japan (ewj) d1 ewj, japan stocks etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-cci-japan-ewj-d1/" data-despliega="d-macd-cci-japan-ewj-d1">Quincke</a><br><span class="tecnico">MACD + CCI · Japan (EWJ) D1</span><br><span class="quien">EWJ, Japan stocks ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="3" data-precio="110" data-record="0.10000000000000009" data-dias="68" data-juez="" data-pf="2.254177167497927" data-anual="0.1409" data-nombre="quincke" data-buscar="quincke macd + cci · japan (ewj) d1 ewj, japan stocks etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-cci-japan-ewj-d1/" data-despliega="d-macd-cci-japan-ewj-d1">Quincke</a><br><span class="tecnico">MACD + CCI · Japan (EWJ) D1</span><br><span class="quien">EWJ, Japan stocks ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -1402,8 +1402,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/sma-atr-us-real-estate-vnq-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="20" data-precio="103" data-record="0.030000000000000027" data-dias="68" data-juez="" data-pf="1.9489775366643696" data-anual="0.0686" data-nombre="van der waals" data-buscar="van der waals macd + cci · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-cci-developed-markets-vea-h4/" data-despliega="d-macd-cci-developed-markets-vea-h4">Van der Waals</a><br><span class="tecnico">MACD + CCI · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="20" data-precio="103" data-record="0.030000000000000027" data-dias="68" data-juez="" data-pf="1.9489775366643696" data-anual="0.0686" data-nombre="van der waals" data-buscar="van der waals macd + cci · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-cci-developed-markets-vea-h4/" data-despliega="d-macd-cci-developed-markets-vea-h4">Van der Waals</a><br><span class="tecnico">MACD + CCI · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -1461,8 +1461,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/macd-cci-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="21" data-precio="103" data-record="0.030000000000000027" data-dias="68" data-juez="" data-pf="2.617094912576003" data-anual="0.1485" data-nombre="parnu" data-buscar="parnu macd + session open · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-session-open-developed-markets-vea-h4/" data-despliega="d-macd-session-open-developed-markets-vea-h4">Pärnu</a><br><span class="tecnico">MACD + session open · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="21" data-precio="103" data-record="0.030000000000000027" data-dias="68" data-juez="" data-pf="2.617094912576003" data-anual="0.1485" data-nombre="parnu" data-buscar="parnu macd + session open · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-session-open-developed-markets-vea-h4/" data-despliega="d-macd-session-open-developed-markets-vea-h4">Pärnu</a><br><span class="tecnico">MACD + session open · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -2287,8 +2287,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/ema-rsi-us-real-estate-iyr-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="35" data-precio="102" data-record="0.020000000000000018" data-dias="98" data-juez="" data-pf="2.7200773791465815" data-anual="0.172" data-nombre="orinoco" data-buscar="orinoco inside bar + macd · eurozone (ezu) h4 ezu, eurozone stocks etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/inside-bar-macd-eurozone-ezu-h4/" data-despliega="d-inside-bar-macd-eurozone-ezu-h4">Orinoco</a><br><span class="tecnico">Inside bar + MACD · Eurozone (EZU) H4</span><br><span class="quien">EZU, eurozone stocks ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="35" data-precio="102" data-record="0.020000000000000018" data-dias="98" data-juez="" data-pf="2.7200773791465815" data-anual="0.172" data-nombre="orinoco" data-buscar="orinoco inside bar + macd · eurozone (ezu) h4 ezu, eurozone stocks etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/inside-bar-macd-eurozone-ezu-h4/" data-despliega="d-inside-bar-macd-eurozone-ezu-h4">Orinoco</a><br><span class="tecnico">Inside bar + MACD · Eurozone (EZU) H4</span><br><span class="quien">EZU, eurozone stocks ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Sep 2026</td>
   <td class="n">98 d</td>
   <td class="n">$100</td>
@@ -3168,8 +3168,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/engulfing-bear-macd-jpmorgan-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="50" data-precio="101" data-record="0.010000000000000009" data-dias="68" data-juez="" data-pf="1.9688753378144268" data-anual="0.1815" data-nombre="chinook" data-buscar="chinook macd + sma · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-sma-developed-markets-vea-h4/" data-despliega="d-macd-sma-developed-markets-vea-h4">Chinook</a><br><span class="tecnico">MACD + SMA · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="50" data-precio="101" data-record="0.010000000000000009" data-dias="68" data-juez="" data-pf="1.9688753378144268" data-anual="0.1815" data-nombre="chinook" data-buscar="chinook macd + sma · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-sma-developed-markets-vea-h4/" data-despliega="d-macd-sma-developed-markets-vea-h4">Chinook</a><br><span class="tecnico">MACD + SMA · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -4273,8 +4273,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/roc-momentum-trix-turn-australia-asx-200-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="indices" data-velas="H4" data-horario="europa" data-origen="bfx" data-pos="69" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.8910735178200924" data-anual="0.034" data-nombre="asclepius" data-buscar="asclepius rsi + mfi · ibex 35 h4 ibex 35 · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/rsi-mfi-ibex-35-h4/" data-despliega="d-rsi-mfi-ibex-35-h4">Asclepius</a><br><span class="tecnico">RSI + MFI · Ibex 35 H4</span><br><span class="quien">Ibex 35 · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="indices" data-velas="H4" data-horario="europa" data-origen="bfx" data-pos="69" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.8910735178200924" data-anual="0.034" data-nombre="asclepius" data-buscar="asclepius rsi + mfi · ibex 35 h4 ibex 35 · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/rsi-mfi-ibex-35-h4/" data-despliega="d-rsi-mfi-ibex-35-h4">Asclepius</a><br><span class="tecnico">RSI + MFI · Ibex 35 H4</span><br><span class="quien">Ibex 35 · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -5040,8 +5040,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/ichimoku-bollinger-ema-cac-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="indices" data-velas="H4" data-horario="europa" data-origen="bfx" data-pos="82" data-precio="100" data-record="0" data-dias="35" data-juez="" data-pf="1.670102286590135" data-anual="0.0153" data-nombre="jurua" data-buscar="jurua ichimoku + bollinger + adx · cac h4 cac 40 · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/ichimoku-bollinger-adx-cac-h4/" data-despliega="d-ichimoku-bollinger-adx-cac-h4">Juruá</a><br><span class="tecnico">Ichimoku + Bollinger + ADX · CAC H4</span><br><span class="quien">CAC 40 · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="indices" data-velas="H4" data-horario="europa" data-origen="bfx" data-pos="82" data-precio="100" data-record="0" data-dias="35" data-juez="" data-pf="1.670102286590135" data-anual="0.0153" data-nombre="jurua" data-buscar="jurua ichimoku + bollinger + adx · cac h4 cac 40 · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/ichimoku-bollinger-adx-cac-h4/" data-despliega="d-ichimoku-bollinger-adx-cac-h4">Juruá</a><br><span class="tecnico">Ichimoku + Bollinger + ADX · CAC H4</span><br><span class="quien">CAC 40 · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>03 Nov 2026</td>
   <td class="n">35 d</td>
   <td class="n">$100</td>
@@ -5276,8 +5276,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/bollinger-keltner-euro-stoxx-50-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="indices" data-velas="D1" data-horario="europa" data-origen="bfx" data-pos="86" data-precio="100" data-record="0" data-dias="35" data-juez="" data-pf="1.5208163038285474" data-anual="0.0166" data-nombre="hun hunahpu" data-buscar="hun hunahpu bollinger + outside bar · cac d1 cac 40 · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/bollinger-outside-bar-cac-d1/" data-despliega="d-bollinger-outside-bar-cac-d1">Hun Hunahpu</a><br><span class="tecnico">Bollinger + outside bar · CAC D1</span><br><span class="quien">CAC 40 · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="indices" data-velas="D1" data-horario="europa" data-origen="bfx" data-pos="86" data-precio="100" data-record="0" data-dias="35" data-juez="" data-pf="1.5208163038285474" data-anual="0.0166" data-nombre="hun hunahpu" data-buscar="hun hunahpu bollinger + outside bar · cac d1 cac 40 · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/bollinger-outside-bar-cac-d1/" data-despliega="d-bollinger-outside-bar-cac-d1">Hun Hunahpu</a><br><span class="tecnico">Bollinger + outside bar · CAC D1</span><br><span class="quien">CAC 40 · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>03 Nov 2026</td>
   <td class="n">35 d</td>
   <td class="n">$100</td>
@@ -5394,8 +5394,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/bollinger-cac-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="88" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.6498573423945155" data-anual="0.0735" data-nombre="pechora" data-buscar="pechora bollinger + smma + session high · developed markets (efa) h4 efa, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/bollinger-smma-session-high-developed-markets-efa-h4/" data-despliega="d-bollinger-smma-session-high-developed-markets-efa-h4">Pechora</a><br><span class="tecnico">Bollinger + SMMA + session high · Developed markets (EFA) H4</span><br><span class="quien">EFA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="88" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.6498573423945155" data-anual="0.0735" data-nombre="pechora" data-buscar="pechora bollinger + smma + session high · developed markets (efa) h4 efa, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/bollinger-smma-session-high-developed-markets-efa-h4/" data-despliega="d-bollinger-smma-session-high-developed-markets-efa-h4">Pechora</a><br><span class="tecnico">Bollinger + SMMA + session high · Developed markets (EFA) H4</span><br><span class="quien">EFA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -5571,8 +5571,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/bollinger-ichimoku-us-tech-xlk-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="91" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="5.2832912460159385" data-anual="0.5362" data-nombre="chatelet" data-buscar="chatelet trix + chaikin volatility · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/trix-chaikin-volatility-developed-markets-vea-h4/" data-despliega="d-trix-chaikin-volatility-developed-markets-vea-h4">Châtelet</a><br><span class="tecnico">TRIX + Chaikin volatility · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="91" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="5.2832912460159385" data-anual="0.5362" data-nombre="chatelet" data-buscar="chatelet trix + chaikin volatility · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/trix-chaikin-volatility-developed-markets-vea-h4/" data-despliega="d-trix-chaikin-volatility-developed-markets-vea-h4">Châtelet</a><br><span class="tecnico">TRIX + Chaikin volatility · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -6082,8 +6082,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/weak-buying-pressure-sp-500-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="100" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.6633560782871675" data-anual="0.0822" data-nombre="portunus" data-buscar="portunus bollinger · gold miners (gdx) d1 gdx, gold miners etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/bollinger-gold-miners-gdx-d1/" data-despliega="d-bollinger-gold-miners-gdx-d1">Portunus</a><br><span class="tecnico">Bollinger · Gold miners (GDX) D1</span><br><span class="quien">GDX, gold miners ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="100" data-precio="100" data-record="0" data-dias="68" data-juez="" data-pf="1.6633560782871675" data-anual="0.0822" data-nombre="portunus" data-buscar="portunus bollinger · gold miners (gdx) d1 gdx, gold miners etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/bollinger-gold-miners-gdx-d1/" data-despliega="d-bollinger-gold-miners-gdx-d1">Portunus</a><br><span class="tecnico">Bollinger · Gold miners (GDX) D1</span><br><span class="quien">GDX, gold miners ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -6609,8 +6609,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/adx-rsi-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="109" data-precio="99" data-record="-0.010000000000000009" data-dias="68" data-juez="" data-pf="1.62286283360343" data-anual="0.1134" data-nombre="tocantins" data-buscar="tocantins bollinger + smma · developed markets (efa) h4 efa, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/bollinger-smma-developed-markets-efa-h4/" data-despliega="d-bollinger-smma-developed-markets-efa-h4">Tocantins</a><br><span class="tecnico">Bollinger + SMMA · Developed markets (EFA) H4</span><br><span class="quien">EFA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="109" data-precio="99" data-record="-0.010000000000000009" data-dias="68" data-juez="" data-pf="1.62286283360343" data-anual="0.1134" data-nombre="tocantins" data-buscar="tocantins bollinger + smma · developed markets (efa) h4 efa, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/bollinger-smma-developed-markets-efa-h4/" data-despliega="d-bollinger-smma-developed-markets-efa-h4">Tocantins</a><br><span class="tecnico">Bollinger + SMMA · Developed markets (EFA) H4</span><br><span class="quien">EFA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -6668,8 +6668,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/bollinger-smma-developed-markets-efa-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="110" data-precio="99" data-record="-0.010000000000000009" data-dias="68" data-juez="" data-pf="1.7311076485953905" data-anual="0.1486" data-nombre="elizabeth alexander" data-buscar="elizabeth alexander macd + keltner · developed markets (efa) d1 efa, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-developed-markets-efa-d1/" data-despliega="d-macd-keltner-developed-markets-efa-d1">Elizabeth Alexander</a><br><span class="tecnico">MACD + Keltner · Developed markets (EFA) D1</span><br><span class="quien">EFA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="110" data-precio="99" data-record="-0.010000000000000009" data-dias="68" data-juez="" data-pf="1.7311076485953905" data-anual="0.1486" data-nombre="elizabeth alexander" data-buscar="elizabeth alexander macd + keltner · developed markets (efa) d1 efa, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-developed-markets-efa-d1/" data-despliega="d-macd-keltner-developed-markets-efa-d1">Elizabeth Alexander</a><br><span class="tecnico">MACD + Keltner · Developed markets (EFA) D1</span><br><span class="quien">EFA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -7612,8 +7612,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/standard-deviation-atr-ibex-35-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="126" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.6772776916253833" data-anual="0.2777" data-nombre="notec" data-buscar="notec parabolic sar + lwma · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/parabolic-sar-lwma-developed-markets-vea-h4/" data-despliega="d-parabolic-sar-lwma-developed-markets-vea-h4">Noteć</a><br><span class="tecnico">Parabolic SAR + LWMA · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="126" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.6772776916253833" data-anual="0.2777" data-nombre="notec" data-buscar="notec parabolic sar + lwma · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/parabolic-sar-lwma-developed-markets-vea-h4/" data-despliega="d-parabolic-sar-lwma-developed-markets-vea-h4">Noteć</a><br><span class="tecnico">Parabolic SAR + LWMA · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -7730,8 +7730,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/rsi-cci-japan-ewj-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="128" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.029243128466521" data-anual="0.1185" data-nombre="ljubljanica" data-buscar="ljubljanica macd + keltner + ichimoku · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-ichimoku-developed-markets-vea-h4/" data-despliega="d-macd-keltner-ichimoku-developed-markets-vea-h4">Ljubljanica</a><br><span class="tecnico">MACD + Keltner + Ichimoku · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="128" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.029243128466521" data-anual="0.1185" data-nombre="ljubljanica" data-buscar="ljubljanica macd + keltner + ichimoku · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-ichimoku-developed-markets-vea-h4/" data-despliega="d-macd-keltner-ichimoku-developed-markets-vea-h4">Ljubljanica</a><br><span class="tecnico">MACD + Keltner + Ichimoku · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -7789,8 +7789,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/macd-keltner-ichimoku-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="129" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.5691419678001832" data-anual="0.2546" data-nombre="james prescott joule" data-buscar="james prescott joule accelerator + awesome oscillator · developed markets (vea) d1 vea, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/accelerator-awesome-oscillator-developed-markets-vea-d1/" data-despliega="d-accelerator-awesome-oscillator-developed-markets-vea-d1">James Prescott Joule</a><br><span class="tecnico">Accelerator + Awesome Oscillator · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="129" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="2.5691419678001832" data-anual="0.2546" data-nombre="james prescott joule" data-buscar="james prescott joule accelerator + awesome oscillator · developed markets (vea) d1 vea, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/accelerator-awesome-oscillator-developed-markets-vea-d1/" data-despliega="d-accelerator-awesome-oscillator-developed-markets-vea-d1">James Prescott Joule</a><br><span class="tecnico">Accelerator + Awesome Oscillator · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -7848,8 +7848,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/accelerator-awesome-oscillator-developed-markets-vea-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="130" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="1.9810617166870397" data-anual="0.1665" data-nombre="tehuantepecer" data-buscar="tehuantepecer macd + range · developed markets (efa) d1 efa, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-range-developed-markets-efa-d1/" data-despliega="d-macd-range-developed-markets-efa-d1">Tehuantepecer</a><br><span class="tecnico">MACD + range · Developed markets (EFA) D1</span><br><span class="quien">EFA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="130" data-precio="96" data-record="-0.040000000000000036" data-dias="68" data-juez="" data-pf="1.9810617166870397" data-anual="0.1665" data-nombre="tehuantepecer" data-buscar="tehuantepecer macd + range · developed markets (efa) d1 efa, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-range-developed-markets-efa-d1/" data-despliega="d-macd-range-developed-markets-efa-d1">Tehuantepecer</a><br><span class="tecnico">MACD + range · Developed markets (EFA) D1</span><br><span class="quien">EFA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -8379,8 +8379,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/parabolic-sar-keltner-developed-markets-efa-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="139" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="3.8099955810173136" data-anual="0.188" data-nombre="victor albert bailey" data-buscar="victor albert bailey roc + trix · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/roc-trix-developed-markets-vea-h4/" data-despliega="d-roc-trix-developed-markets-vea-h4">Victor Albert Bailey</a><br><span class="tecnico">ROC + TRIX · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="139" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="3.8099955810173136" data-anual="0.188" data-nombre="victor albert bailey" data-buscar="victor albert bailey roc + trix · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/roc-trix-developed-markets-vea-h4/" data-despliega="d-roc-trix-developed-markets-vea-h4">Victor Albert Bailey</a><br><span class="tecnico">ROC + TRIX · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -8438,8 +8438,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/roc-trix-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="140" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="2.6664746919994062" data-anual="0.1946" data-nombre="jiu" data-buscar="jiu macd + keltner · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-developed-markets-vea-h4/" data-despliega="d-macd-keltner-developed-markets-vea-h4">Jiu</a><br><span class="tecnico">MACD + Keltner · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="140" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="2.6664746919994062" data-anual="0.1946" data-nombre="jiu" data-buscar="jiu macd + keltner · developed markets (vea) h4 vea, developed markets etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-keltner-developed-markets-vea-h4/" data-despliega="d-macd-keltner-developed-markets-vea-h4">Jiu</a><br><span class="tecnico">MACD + Keltner · Developed markets (VEA) H4</span><br><span class="quien">VEA, developed markets ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -8497,8 +8497,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/macd-keltner-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="141" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="2.0653616896018834" data-anual="0.0709" data-nombre="bosmans" data-buscar="bosmans cci · japan (ewj) h4 ewj, japan stocks etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/cci-japan-ewj-h4/" data-despliega="d-cci-japan-ewj-h4">Bosmans</a><br><span class="tecnico">CCI · Japan (EWJ) H4</span><br><span class="quien">EWJ, Japan stocks ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="141" data-precio="94" data-record="-0.06000000000000005" data-dias="68" data-juez="" data-pf="2.0653616896018834" data-anual="0.0709" data-nombre="bosmans" data-buscar="bosmans cci · japan (ewj) h4 ewj, japan stocks etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/cci-japan-ewj-h4/" data-despliega="d-cci-japan-ewj-h4">Bosmans</a><br><span class="tecnico">CCI · Japan (EWJ) H4</span><br><span class="quien">EWJ, Japan stocks ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -8615,8 +8615,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/parabolic-sar-ichimoku-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="143" data-precio="93" data-record="-0.06999999999999995" data-dias="98" data-juez="" data-pf="2.307709370340188" data-anual="0.203" data-nombre="northern dvina" data-buscar="northern dvina macd + ichimoku · eurozone (ezu) h4 ezu, eurozone stocks etf · 4-hour candles">
-  <td><a class="robot" href="/067e93f98c/robots/macd-ichimoku-eurozone-ezu-h4/" data-despliega="d-macd-ichimoku-eurozone-ezu-h4">Northern Dvina</a><br><span class="tecnico">MACD + Ichimoku · Eurozone (EZU) H4</span><br><span class="quien">EZU, eurozone stocks ETF · 4-hour candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="H4" data-horario="eeuu" data-origen="bfx" data-pos="143" data-precio="93" data-record="-0.06999999999999995" data-dias="98" data-juez="" data-pf="2.307709370340188" data-anual="0.203" data-nombre="northern dvina" data-buscar="northern dvina macd + ichimoku · eurozone (ezu) h4 ezu, eurozone stocks etf · 4-hour candles">
+  <td><a class="robot" href="/067e93f98c/robots/macd-ichimoku-eurozone-ezu-h4/" data-despliega="d-macd-ichimoku-eurozone-ezu-h4">Northern Dvina</a><br><span class="tecnico">MACD + Ichimoku · Eurozone (EZU) H4</span><br><span class="quien">EZU, eurozone stocks ETF · 4-hour candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Sep 2026</td>
   <td class="n">98 d</td>
   <td class="n">$100</td>
@@ -8733,8 +8733,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/stochastic-xlv-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="145" data-precio="93" data-record="-0.06999999999999995" data-dias="68" data-juez="" data-pf="2.5430397902594937" data-anual="0.2843" data-nombre="patrick blackett" data-buscar="patrick blackett awesome oscillator + accelerator · developed markets (vea) d1 vea, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-developed-markets-vea-d1">Patrick Blackett</a><br><span class="tecnico">Awesome Oscillator + Accelerator · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="145" data-precio="93" data-record="-0.06999999999999995" data-dias="68" data-juez="" data-pf="2.5430397902594937" data-anual="0.2843" data-nombre="patrick blackett" data-buscar="patrick blackett awesome oscillator + accelerator · developed markets (vea) d1 vea, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-developed-markets-vea-d1">Patrick Blackett</a><br><span class="tecnico">Awesome Oscillator + Accelerator · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -8969,8 +8969,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/ichimoku-bollinger-developed-markets-vea-h4/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="149" data-precio="92" data-record="-0.07999999999999996" data-dias="68" data-juez="" data-pf="2.471953665361328" data-anual="0.1438" data-nombre="max wien" data-buscar="max wien awesome oscillator + accelerator, stop entry · developed markets (vea) d1 vea, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-stop-entry-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-stop-entry-developed-markets-vea-d1">Max Wien</a><br><span class="tecnico">Awesome Oscillator + Accelerator, stop entry · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="149" data-precio="92" data-record="-0.07999999999999996" data-dias="68" data-juez="" data-pf="2.471953665361328" data-anual="0.1438" data-nombre="max wien" data-buscar="max wien awesome oscillator + accelerator, stop entry · developed markets (vea) d1 vea, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-stop-entry-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-stop-entry-developed-markets-vea-d1">Max Wien</a><br><span class="tecnico">Awesome Oscillator + Accelerator, stop entry · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
@@ -9028,8 +9028,8 @@
   </section>
   <p class="desplegable-pie">A backtest is the past, fitted to measure; the quarantine is a simulation, with no real money. Neither promises anything. <a href="/067e93f98c/robots/awesome-oscillator-accelerator-stop-entry-developed-markets-vea-d1/">Its full record</a></p>
 </div></td></tr>
-<tr data-estado="nuevo" data-donde="reserva" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="150" data-precio="91" data-record="-0.08999999999999997" data-dias="68" data-juez="" data-pf="2.2661993235447304" data-anual="0.2083" data-nombre="somerville" data-buscar="somerville awesome oscillator + accelerator + macd · developed markets (vea) d1 vea, developed markets etf · daily candles">
-  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-macd-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-macd-developed-markets-vea-d1">Somerville</a><br><span class="tecnico">Awesome Oscillator + Accelerator + MACD · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-reserva">Reserve</span></td>
+<tr data-estado="nuevo" data-donde="misma" data-clase="etf" data-velas="D1" data-horario="eeuu" data-origen="bfx" data-pos="150" data-precio="91" data-record="-0.08999999999999997" data-dias="68" data-juez="" data-pf="2.2661993235447304" data-anual="0.2083" data-nombre="somerville" data-buscar="somerville awesome oscillator + accelerator + macd · developed markets (vea) d1 vea, developed markets etf · daily candles">
+  <td><a class="robot" href="/067e93f98c/robots/awesome-oscillator-accelerator-macd-developed-markets-vea-d1/" data-despliega="d-awesome-oscillator-accelerator-macd-developed-markets-vea-d1">Somerville</a><br><span class="tecnico">Awesome Oscillator + Accelerator + MACD · Developed markets (VEA) D1</span><br><span class="quien">VEA, developed markets ETF · daily candles</span><br><span class="donde en-misma">Same bet</span></td>
   <td>01 Oct 2026</td>
   <td class="n">68 d</td>
   <td class="n">$100</td>
