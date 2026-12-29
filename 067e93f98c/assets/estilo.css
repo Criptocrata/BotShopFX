@@ -349,6 +349,11 @@ img, svg { max-width: 100%; }
 .puesto-precio span { font-size: 12px; font-weight: 800; white-space: nowrap; }
 .puesto-libre, .puesto-pendiente { color: var(--suave); }
 .pendiente { flex: 0 1 auto; font-size: 12px; font-weight: 700; color: var(--suave); text-align: right; }
+/* Lo que gana o pierde cada cartera (29-12-2026). */
+.cartera-gana { border-top: 1px solid var(--borde); padding-top: 14px; }
+.gana-cifra { margin: 4px 0 0; font-family: var(--display); font-weight: 900; font-size: 32px; line-height: 1; font-variant-numeric: tabular-nums; }
+.en-pct { font-size: .62em; font-weight: 700; white-space: nowrap; }
+.suelta .en-pct, .media-cartera p:not(.media-cifra) .en-pct { font-size: 1em; font-weight: inherit; }
 .cartera-pie { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; border-top: 1px solid var(--borde); padding-top: 14px; }
 .precio-paquete { margin: 2px 0 0; font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; color: var(--suave); }
 .suelta { margin: 2px 0 0; font-size: 13px; color: var(--suave); }
@@ -393,6 +398,12 @@ img, svg { max-width: 100%; }
 .puesto-num .mini { font-size: 11px; }
 .cifra-puesto { font-family: var(--display); font-weight: 900; font-size: 34px; line-height: 1; }
 .cartera-cuerpo > .columna { gap: 16px; }
+/* En una pantalla estrecha, lo que gana o pierde va antes que los puestos (29-12-2026). */
+@media (max-width: 1005px) {
+  .cartera-cuerpo > .columna { display: contents; }
+  .cartera-cuerpo > .columna > * { flex: 1 1 100%; }
+  .cartera-cuerpo > .columna > [aria-labelledby="gana"] { order: -1; }
+}
 .caja-cartera { flex: none; min-width: 0; }
 .caja-cartera .precio-paquete { font-size: 40px; color: var(--tinta); }
 .caja-cartera .suelta { margin-top: 10px; font-size: 15px; color: var(--texto); }
@@ -400,6 +411,7 @@ img, svg { max-width: 100%; }
 .media-cartera h2 { font-size: 18px; }
 .media-cifra { margin: 6px 0 0; font-family: var(--display); font-weight: 900; font-size: 44px; line-height: 1; font-variant-numeric: tabular-nums; }
 .media-cartera p { margin: 6px 0 0; color: var(--texto); }
+.media-cartera .sube { color: var(--verde); } .media-cartera .baja { color: var(--rojo); } .media-cartera .igual { color: var(--suave); }
 .media-cartera .letra-pequena { font-size: 13px; color: var(--suave); }
 .aviso-cartera { background: #FFF7EC; border: 1px solid #F1D3A6; border-radius: 16px; padding: 16px 18px; font-size: 14.5px; color: #5B3B06; }
 .aviso-cartera p { margin: 0; }
