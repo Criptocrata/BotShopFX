@@ -357,6 +357,7 @@ img, svg { max-width: 100%; }
 .cartera-pie { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; border-top: 1px solid var(--borde); padding-top: 14px; }
 .precio-paquete { margin: 2px 0 0; font-family: var(--display); font-weight: 900; font-size: 26px; line-height: 1.05; text-transform: uppercase; color: var(--suave); }
 .suelta { margin: 2px 0 0; font-size: 13px; color: var(--suave); }
+.de-quien { margin: -6px 0 0; }
 .reglas { padding-top: 32px; padding-bottom: 64px; }
 .reglas .pasos li { flex-basis: 240px; }
 /* Las pestañas del tablero: en cartera, reserva, retirados y todos (las mueve cliente.js; sin él no salen). */
